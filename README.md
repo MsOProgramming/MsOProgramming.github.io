@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html>
-<<head>
-    <title>My Page</title>
-<!--<style>
+<head>
+    <!-- <title>My Page</title> -->
+<!-- <style>
     body{
     font-size: 20px;
     color:blue;
@@ -18,8 +18,8 @@
     #navbar a {
     padding:15px;
     }
-    </style>-->
-</head> 
+    </style> -->
+</head>
 
 <body style="background-color:powderblue">
     <h1>My Nav element</h1>
